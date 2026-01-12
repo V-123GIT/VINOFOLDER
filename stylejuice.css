@@ -1,0 +1,107 @@
+@import url("https://fonts.google.com/specimen/Raleway");
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Raleway',sans-serif;
+}
+body{
+    background: #fffaf3;
+    color: #333;
+}
+/* Navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.logo{
+    font-size: 1.8rem;
+}
+.logo span{ color: #ff7a00;}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap:30px;
+}
+.navbar a{
+    text-decoration: none;
+    color:#333;
+    font-weight: 500;
+}
+.navbar a:hover{
+    color: #ff7a00;
+}
+/* Hero */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:60px;
+}
+.hero-text h2{
+    font-size: 3rem;
+    color: #ff7a00;
+}
+.hero-text p{
+    margin: 20px 0;
+    font-size: 1.1rem;
+}
+.hero-text button{
+    padding: 14px 35px;
+    border: none;
+    background: #ff7a00;
+    color: #fff;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero-text button:hover{
+    background: #e96b00;
+    box-shadow: 0 8px 20px rgba(255, 122, 0, 0.4);
+}
+.hero-img img{
+    width: 380px;
+    border-radius: 20px;
+}
+/* Features */
+.features{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 60px;
+}
+.card{
+    background: #fff;
+    padding: 30px;
+    width: 220px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.card:hover{
+    transform: rotateY(-10px);
+}
+.card h3{
+    margin: 10px 0;
+}
+/* Responsive */
+@media(max-width:768px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-img img{
+        width: 280px;
+        margin-top: 30px;
+    }
+    .features{
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshsip Company</title>
+    <link rel="stylesheet" href="stylejuice.css">
+</head>
+<body>
+    <!-- Nav bar -->
+     <nav class="navbar">
+        <h1 class="logo">Fresh <span>sip</span></h1>
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="">Flavours</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Conatct</a></li>  
+        </ul>
+     </nav>
+     <!-- Hero Section -->
+   <section class="hero">
+    <div class="hero-text">
+     <h2>100% Natural <br> Fresh Juices</h2>   
+     <p>Made from Real Fruits. No sugar. No Preservatives.</p>
+     <button id="orderBtn">Order Now</button>
+    </div>
+    <div class="hero-img">
+        <img src="Freshjuice.jpg">
+    </div>
+   </section>   
+   <div class="card">
+    <h3>Cold Pressed</h3>
+    <p>Maximum Nutrition preserved</p>
+   </div>
+   <div class="card">
+    <h3>Eco Friendly</h3>
+    <p>100% recyclable bottles</p>
+   </div>
+   <script>
+    const orderBtn=document.getElementById("orderBtn");
+    orderBtn.addEventListener("click",()=>{
+        orderBtn.innerText="Processing...";
+        orderBtn.disabled="true";
+        setTimeout(()=>{
+            alert("Your Fresh juice is on the way");
+            orderBtn.innerText="Order Now";
+            orderBtn.disabled="false";
+        },1500);
+    });
+   </script>
+</body>
+</html>
